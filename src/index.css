@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  color: #000;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 900;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  border-bottom: 3px solid #000;
+  padding-bottom: 12px;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 32px;
+  margin-top: 6px;
+}
+
+label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 6px;
+}
+
+input, textarea {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 0;
+  color: #000;
+  font-size: 14px;
+  font-family: inherit;
+  padding: 10px 12px;
+  width: 100%;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  background: #f5f5f5;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button {
+  background: #000;
+  border: 2px solid #000;
+  border-radius: 0;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 20px;
+  transition: background 0.1s, color 0.1s;
+  margin-top: 24px;
+}
+
+button:hover:not(:disabled) {
+  background: #fff;
+  color: #000;
+}
+
+button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+button.secondary {
+  background: #fff;
+  color: #000;
+  margin-top: 8px;
+}
+
+button.secondary:hover:not(:disabled) {
+  background: #000;
+  color: #fff;
+}
+
+/* Calendar — react-day-picker v10 */
+.date-picker-wrapper {
+  border: 2px solid #000;
+  padding: 12px;
+  margin-top: 0;
+}
+
+.rdp-root {
+  --rdp-accent-color: #000;
+  --rdp-accent-background-color: #000;
+  --rdp-today-color: #000;
+  --rdp-day_button-border-radius: 0 !important;
+  --rdp-selected-border: 2px solid #000;
+}
+
+.rdp-day_button {
+  border-radius: 0 !important;
+}
+
+.rdp-chevron { fill: #000 !important; }
+
+.rdp-selected .rdp-day_button {
+  background: #000;
+  color: #fff;
+}
+
+.rdp-day_button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.rdp-today:not(.rdp-outside) {
+  color: #000 !important;
+  font-weight: 900;
+  text-decoration: underline;
+}
+
+.rdp-month_caption {
+  font-weight: 900;
+}
+
+
+/* Link box */
+.link-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 32px;
+  border: 3px solid #000;
+  padding: 20px;
+}
+
+.link-box p {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.link-row {
+  display: flex;
+  gap: 0;
+}
+
+.link-text {
+  border: 2px solid #000;
+  border-right: none;
+  padding: 10px 12px;
+  flex: 1;
+  font-size: 12px;
+  color: #333;
+  word-break: break-all;
+  background: #f5f5f5;
+}
+
+.link-row button { margin-top: 0; }
+
+/* Event page */
+.event-header {
+  border-bottom: 3px solid #000;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+.meta {
+  font-size: 12px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-top: 4px;
+}
+
+.description {
+  color: #000;
+  line-height: 1.7;
+  margin-top: 16px;
+  border-left: 3px solid #000;
+  padding-left: 12px;
+}
+
+.rsvp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 32px;
+  border: 2px solid #000;
+  padding: 20px;
+}
+
+.rsvp-form label { margin-top: 0; }
+
+.response-buttons {
+  display: flex;
+  gap: 0;
+  margin-top: 12px;
+}
+
+.response-buttons button { margin-top: 0; flex: 1; border-radius: 0; }
+.response-buttons button + button { border-left: none; }
+.response-buttons button.yes { background: #000; color: #fff; }
+.response-buttons button.maybe { background: #fff; color: #000; }
+.response-buttons button.no { background: #fff; color: #000; }
+.response-buttons button.yes:hover:not(:disabled) { background: #333; }
+.response-buttons button.maybe:hover:not(:disabled) { background: #f0f0f0; }
+.response-buttons button.no:hover:not(:disabled) { background: #f0f0f0; }
+
+.thanks {
+  color: #000;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 24px;
+  border: 2px solid #000;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.thanks-yes {
+  border-width: 3px;
+}
+
+.party {
+  font-size: 24px;
+  animation: pop 0.4s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  display: inline-block;
+}
+
+@keyframes pop {
+  0%   { transform: scale(0); opacity: 0; }
+  60%  { transform: scale(1.4); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+.rsvp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 32px;
+  border: 2px solid #000;
+}
+
+.rsvp-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.rsvp-row:last-child { border-bottom: none; }
+
+.tag { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; min-width: 48px; }
+.tag.yes { color: #000; }
+.tag.maybe { color: #666; }
+.tag.no { color: #999; }
+
+.error { color: red; font-size: 12px; margin-top: 8px; font-weight: 700; }
